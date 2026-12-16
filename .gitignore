@@ -15,3 +15,21 @@ Claude outputs/
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
+
+# Privates: nie auf GitHub hochladen
+.env
+.env.*
+!.env.example
+!.env.sample
+*.kdbx
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*.json
+[Pp]asswoerter*
+[Pp]asswörter*
+~$*
+.~lock.*
+*.lnk
+desktop.ini
