@@ -8,7 +8,7 @@ Kaggle Rossmann data; new angle: **plan/actual, variance, and a cost/profit
 
 ## Environment (important!)
 - **Windows + PowerShell**, Anaconda, VS Code. Pandas lives in the Anaconda
-  Python (`C:/Users/susan/anaconda3/python.exe`), **not** the Windows-Store
+  Python (`C:/Dev/conda/envs/py312/python.exe`), **not** the Windows-Store
   Python 3.14 (which has no pandas).
 - **Give PowerShell commands one at a time**; **no here-strings** (they hang).
 
